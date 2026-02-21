@@ -27,7 +27,7 @@ if (company == null) {
 
 		<div class="nav-links">
 			<a href="/PlacementTrackerSystem/index.jsp">Home</a> <a
-				href="PlacementTrackerSystem/company_logout.jsp">Logout</a>
+				href="/PlacementTrackerSystem/adminLogout">Logout</a>
 		</div>
 	</div>
 

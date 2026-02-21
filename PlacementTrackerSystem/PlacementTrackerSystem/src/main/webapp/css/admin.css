@@ -1,0 +1,116 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(120deg, #4e73df, #1cc88a);
+    min-height: 100vh;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+/* Table header */
+th {
+    background: #4e73df;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* Table rows */
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* Row hover effect */
+tr:hover {
+    background: #f1f4ff;
+    transition: 0.3s;
+}
+
+/* Back button */
+a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #4e73df;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #2e59d9;
+}
+
+/* Card style */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Card text always visible */
+.card a {
+    text-decoration: none;
+    color: #333;          /* visible text */
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+}
+
+/* Hover: only translate animation */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
